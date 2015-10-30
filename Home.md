@@ -36,6 +36,7 @@ In order to capture data from the `vm` code execution the following function(s) 
 * `_result` [`*`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects) - The return result of the executed code
 * `_exception` [`Object`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) - A hash containing the error message, stack trace, and scope of where the exception was caught (the `child_process` or the `vm`)
 * `_stdout` [`Array`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) - An array of stringified values from any calls made by `sbx.log()` inside the `vm`
+* [`context variables`] [`*`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects) - Any variables passed to the VM. Any variables created inside the VM that need to be accessed should be returned and accessed via `_result` since `vm` code is executed inside a function
 
 ---
 <br>
