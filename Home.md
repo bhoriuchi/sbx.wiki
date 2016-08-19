@@ -1,4 +1,4 @@
-# sbx 2.x.x
+# sbx
 ---
 Run untrusted code as a VM in a child process
 
